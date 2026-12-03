@@ -60,6 +60,21 @@ layout: home
     border-top: 1px solid #eee;
   }
 
+  /* ── Contact line ── */
+  .contact-line {
+    margin-top: 24px;
+    font-size: 1rem;
+    color: #555;
+  }
+
+  .contact-line a {
+    color: #555;
+    text-decoration: none;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .contact-line a:hover { color: #007bff; border-color: #007bff; }
+
   /* ── About Section ── */
   .about-container {
     display: flex;
@@ -89,6 +104,23 @@ layout: home
     border-radius: 16px;
     box-shadow: 0 8px 20px rgba(0,0,0,0.1);
     display: block;
+  }
+
+  /* ── Tags ── */
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+  }
+
+  .tag {
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: #555;
+    background: #f0f4f8;
+    padding: 4px 10px;
+    border-radius: 20px;
   }
 
   /* ── Research Papers ── */
@@ -144,29 +176,43 @@ layout: home
   details > summary::before { content: "▸ "; }
   details[open] > summary::before { content: "▾ "; }
 
-  /* ── Skills Section ── */
-  .skills-grid {
+  /* ── CV Table Sections ── */
+  .cv-section {
+    margin-bottom: 2.5rem;
+  }
+
+  .cv-entry {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 24px;
-    margin-top: 20px;
-  }
-
-  .skill-block h3 {
-    font-size: 0.85rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: #888;
-    margin: 0 0 8px;
-  }
-
-  .skill-block ul {
-    margin: 0;
-    padding-left: 1.1em;
-    color: #444;
+    grid-template-columns: 90px 1fr;
+    gap: 0 20px;
+    margin-bottom: 1rem;
     font-size: 0.97rem;
-    line-height: 1.8;
+    line-height: 1.5;
+  }
+
+  .cv-year {
+    color: #999;
+    font-size: 0.88rem;
+    padding-top: 2px;
+    white-space: nowrap;
+  }
+
+  .cv-body strong {
+    color: #222;
+    font-weight: 600;
+  }
+
+  .cv-body .cv-where {
+    color: #666;
+    font-style: italic;
+  }
+
+  .cv-body .cv-note {
+    display: block;
+    margin-top: 4px;
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.5;
   }
 
   /* ── Back to Top ── */
@@ -201,26 +247,43 @@ layout: home
 <div class="nav-bar">
   <a href="#about">About</a>
   <a href="#research">Research</a>
-  <a href="#skills">Skills</a>
   <a href="#cv">Education</a>
   <a href="#experience">Teaching & Experience</a>
 </div>
 
-<p style="margin-top: 24px; font-size: 1rem; color: #555;">
+<p class="contact-line">
   <a href="mailto:a.f.brown@uu.nl">a.f.brown@uu.nl</a> &nbsp;·&nbsp;
   <a href="assets/Annika_Brown_CV.pdf">Curriculum Vitae</a>
 </p>
+
+---
 
 <a name="about"></a>
 <h1 id="about">About Me</h1>
 
 <div class="about-container">
   <div class="about-text">
-    My doctoral work centers on early childhood education: access, program design, and impacts in contexts where resources or opportunities are uneven. I study how early conditions shape later outcomes in school and the labor market, and I am particularly interested in what works, for whom, and why. I also have a research interest in migration and refugee integration.
+    My research sits at the intersection of education, development, and policy. I study early childhood programs: who gains access, how program design shapes outcomes, and what expansions mean for the children already inside the system. My current work uses randomized trials and linked administrative data to ask questions that standard evaluations miss — not just whether a program works for those who enter, but what it does to those already enrolled, and whether the tools we use to measure child development are giving us the right answers. I am also interested in how early investments interact with family resources and labor market decisions, and in migration and refugee integration.
+
     <br><br>
-    I came to these questions through years of on-the-ground work with children, families, and marginalized communities — including refugees and people experiencing homelessness — beginning at age 15. I combine that practical experience with research, seeking solutions developed in collaboration with those affected.
+
+    I came to these questions through years of on-the-ground work before I started studying them. I mentored elementary school students in an after-school program for at-risk youth, taught ESL to adult refugees, worked in a toddler classroom for four years, staffed a homeless helpline, ran food distribution for hundreds of families, and spent time in Copenhagen and Reykjavik working directly with refugee organizations. That work shaped what I study and how I think about it.
+
     <br><br>
-    Outside of research, you'll find me outside.
+
+    Outside of research, you will find me outside.
+
+    <div class="tags">
+      <span class="tag">Applied Microeconomics</span>
+      <span class="tag">Economics of Education</span>
+      <span class="tag">Development Economics</span>
+      <span class="tag">Labor Economics</span>
+      <span class="tag">Randomized Controlled Trials</span>
+      <span class="tag">Difference-in-Differences</span>
+      <span class="tag">Psychometric Methods</span>
+      <span class="tag">CBS Microdata</span>
+      <span class="tag">Linked Administrative Data</span>
+    </div>
   </div>
   <div class="about-image">
     <img src="{{ '/assets/pic.jpg' | relative_url }}" alt="Annika Brown">
@@ -255,7 +318,7 @@ layout: home
   <details>
     <summary>Abstract</summary>
     <div class="paper-abstract">
-      Empirical economists often treat test scores as observed outcomes, although these measures are constructed from item responses under explicit psychometric assumptions. This paper examines how those assumptions shape policy-relevant inference in education experiments. Using item-level data from a randomized preschool-access intervention in Bulgaria, I compare Classical Test Theory (CTT) and Item Response Theory (IRT) scores constructed from identical responses across five developmental domains. At the mean, conclusions are stable: CTT and IRT scores are highly correlated and yield statistically similar intent-to-treat effects. In the tails, however, differences are substantively important — IRT produces greater dispersion, generating non-trivial re-ranking, disagreement in at-risk classification, and subgroup treatment-effect differences concentrated among minority children and children not enrolled at baseline. The policy implication is direct: average effects may appear robust while targeting conclusions are not. Sensitivity to scoring rules should be reported routinely as part of transparent policy analysis.
+      Empirical economists often treat test scores as observed outcomes, although these measures are constructed from item responses under explicit psychometric assumptions. This paper examines how those assumptions shape policy-relevant inference in education experiments. Using item-level data from a randomized preschool-access intervention in Bulgaria, I compare Classical Test Theory (CTT) and Item Response Theory (IRT) scores constructed from identical responses across five developmental domains. At the mean, conclusions are stable: CTT and IRT scores are highly correlated and yield statistically similar intent-to-treat effects. In the tails, however, differences are substantively important. Relative to CTT, IRT produces greater dispersion, generating non-trivial re-ranking, disagreement in at-risk classification, and subgroup treatment-effect differences concentrated among minority children and children not enrolled at baseline. The policy implication is direct: average effects may appear robust while targeting conclusions are not. Sensitivity to scoring rules should be reported routinely as part of transparent policy analysis.
     </div>
   </details>
 </div>
@@ -269,7 +332,7 @@ layout: home
   <details>
     <summary>Abstract</summary>
     <div class="paper-abstract">
-      This project studies how childcare subsidies (<em>kinderopvangtoeslag</em>) in the Netherlands affect parents' childcare decisions, parental employment, and children's later school performance. Over the past two decades, the Dutch government has repeatedly changed childcare subsidies, altering affordability across different family types. We use these policy changes — combined with linked administrative data on childcare use, subsidies, parental income, and school test scores from grade 1 — to identify causal effects on childcare take-up, parental employment, and primary school outcomes. The findings will help policymakers understand how childcare subsidies support parental employment and child development, and whether the funding system contributes to more equal opportunities across socioeconomic backgrounds.
+      This project studies how childcare subsidies (<em>kinderopvangtoeslag</em>) in the Netherlands affect parents' childcare decisions, parental employment, and children's later school performance. Over the past two decades, the Dutch government has repeatedly changed childcare subsidies, altering affordability across family types. We use these policy changes combined with linked administrative data on childcare use, subsidies, parental income, and school test scores from grade 1 to identify causal effects on childcare take-up, parental employment, and primary school outcomes. The findings will inform how childcare subsidies support parental employment and child development, and whether the funding system contributes to more equal opportunities across socioeconomic backgrounds.
     </div>
   </details>
 </div>
@@ -301,7 +364,7 @@ layout: home
 
 <div class="paper">
   <div class="paper-title">Empathy in Toddlers: A Cross-Cultural Comparison of Prosocial Actions</div>
-  <div class="paper-authors">2021–2022, Aarhus University & Connecticut College, Independent Study</div>
+  <div class="paper-authors">2021–2022, Aarhus University and Connecticut College, Independent Study</div>
   <div class="paper-abstract">Observed and analyzed prosocial behaviors in toddlers across cultural contexts, with a focus on socioeconomic status.</div>
 </div>
 
@@ -315,50 +378,34 @@ layout: home
 
 ---
 
-<a name="skills"></a>
-<h1 id="skills">Skills & Methods</h1>
-
-<div class="skills-grid">
-  <div class="skill-block">
-    <h3>Fields</h3>
-    <ul>
-      <li>Applied Microeconomics</li>
-      <li>Economics of Education</li>
-      <li>Labor Economics</li>
-      <li>Development Economics</li>
-    </ul>
-  </div>
-  <div class="skill-block">
-    <h3>Methods</h3>
-    <ul>
-      <li>Randomized Controlled Trials</li>
-      <li>Difference-in-Differences</li>
-      <li>Policy Evaluation</li>
-      <li>Psychometric Methods (CTT, IRT)</li>
-    </ul>
-  </div>
-  <div class="skill-block">
-    <h3>Data</h3>
-    <ul>
-      <li>CBS Microdata (Netherlands)</li>
-      <li>Linked Administrative Data</li>
-      <li>Item-Level Assessment Data</li>
-      <li>Survey & Field Data</li>
-    </ul>
-  </div>
-</div>
-
-<a href="#" class="back-to-top">↑ Back to Top</a>
-
----
-
 <a name="cv"></a>
 <h1 id="cv">Education</h1>
 
-- **Ph.D in Economics**, *Utrecht University*, expected 2029
-- **Research Master (M.Sc.) in Multidisciplinary Economics**, *Utrecht University*, 2025  
-  *Bright Minds Fellowship Recipient*
-- **Bachelor of Arts in Quantitative Economics & Econometrics, and Human Development**, *Connecticut College* (with Certificate in Community Action and Public Policy), 2023
+<div class="cv-section">
+  <div class="cv-entry">
+    <div class="cv-year">2025–2029</div>
+    <div class="cv-body">
+      <strong>Ph.D. in Economics</strong>
+      <span class="cv-where">, Utrecht University, Netherlands</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2023–2025</div>
+    <div class="cv-body">
+      <strong>Research Master (M.Sc.) in Multidisciplinary Economics</strong>
+      <span class="cv-where">, Utrecht University, Netherlands</span>
+      <span class="cv-note">Bright Minds Fellowship Recipient</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2019–2023</div>
+    <div class="cv-body">
+      <strong>B.A. in Quantitative Economics and Econometrics, and Human Development</strong>
+      <span class="cv-where">, Connecticut College, USA</span>
+      <span class="cv-note">Certificate in Community Action and Public Policy. Exchange semester, Copenhagen, Denmark (2022).</span>
+    </div>
+  </div>
+</div>
 
 ---
 
@@ -367,65 +414,279 @@ layout: home
 
 ## Teaching
 
-### University
-- **2026** – First Supervisor, *Economic Policy Thesis (Masters level)*, Utrecht University
-- **2026** – Co-Supervisor, *Applied Economics Thesis (Bachelors level)*, Utrecht University
-- **2024–2025** – Tutorial Instructor, *Macroeconomics*, Utrecht University
-- **2024** – Tutorial Instructor, *Microeconomics, Welfare & Institutions*, Utrecht University
-- **2024** – Tutorial Instructor, *Intermediate Microeconomics, Games and Behaviour*, Utrecht University
-- **2023** – Teaching Assistant, *Financial Literacy for Life*, Connecticut College
+<p style="color:#555; line-height:1.75; margin-bottom:28px;">Teaching has been a constant across my life, and the through-line is always the same: I care about connecting with people one on one and finding ways to get them genuinely interested. The challenge of that is different at every age and in every context, and I find it enjoyable at all of them.</p>
 
-### Schools & Community
-- **2021** – Head Teacher, *Mathematics (Primary school)*, Unreasonable Kids College
-- **2019–2023** – Teaching Assistant, *Toddler Program (Pre-primary school)*, Connecticut College Preschool
-- **2019–2020** – Teaching Assistant, *English as a Second Language (Secondary school)*, New London
-- **2019** – Teacher, *English as a Second Language (Adult learning)*, Paper Airplanes: Education for Refugees
-- **2019** – Teaching Assistant, *Mathematics (Primary school)*, Schuylerville Central Schools
-- **2016–2018** – Teaching Assistant, *STEM (Primary school)*, Camp Invention
+<h3 style="color:#555; font-weight:600; margin-top:28px;">University</h3>
+
+<div class="cv-section">
+  <div class="cv-entry">
+    <div class="cv-year">2026</div>
+    <div class="cv-body">
+      <strong>First Supervisor</strong>, Economic Policy Thesis (Masters level)
+      <span class="cv-where">, Utrecht University</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2026</div>
+    <div class="cv-body">
+      <strong>Co-Supervisor</strong>, Applied Economics Thesis (Bachelors level)
+      <span class="cv-where">, Utrecht University</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2024–2025</div>
+    <div class="cv-body">
+      <strong>Tutorial Instructor</strong>, Macroeconomics
+      <span class="cv-where">, Utrecht University</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2024</div>
+    <div class="cv-body">
+      <strong>Tutorial Instructor</strong>, Microeconomics, Welfare and Institutions
+      <span class="cv-where">, Utrecht University</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2024</div>
+    <div class="cv-body">
+      <strong>Tutorial Instructor</strong>, Intermediate Microeconomics, Games and Behaviour
+      <span class="cv-where">, Utrecht University</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2023</div>
+    <div class="cv-body">
+      <strong>Teaching Assistant</strong>, Financial Literacy for Life
+      <span class="cv-where">, Connecticut College</span>
+    </div>
+  </div>
+</div>
+
+<h3 style="color:#555; font-weight:600; margin-top:28px;">Schools and Community</h3>
+
+<div class="cv-section">
+  <div class="cv-entry">
+    <div class="cv-year">2021</div>
+    <div class="cv-body">
+      <strong>Head Teacher</strong>, Mathematics (Primary school)
+      <span class="cv-where">, Unreasonable Kids College</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2019–2023</div>
+    <div class="cv-body">
+      <strong>Teaching Assistant</strong>, Toddler Program (Pre-primary school)
+      <span class="cv-where">, Connecticut College Preschool</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2019–2020</div>
+    <div class="cv-body">
+      <strong>Teaching Assistant</strong>, English as a Second Language (Secondary school)
+      <span class="cv-where">, New London</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2019</div>
+    <div class="cv-body">
+      <strong>Teacher</strong>, English as a Second Language (Adult learning)
+      <span class="cv-where">, Paper Airplanes: Education for Refugees</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2019</div>
+    <div class="cv-body">
+      <strong>Teaching Assistant</strong>, Mathematics (Primary school)
+      <span class="cv-where">, Schuylerville Central Schools</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2016–2018</div>
+    <div class="cv-body">
+      <strong>Teaching Assistant</strong>, STEM (Primary school)
+      <span class="cv-where">, Camp Invention</span>
+    </div>
+  </div>
+</div>
 
 ---
 
-## Conference Presentations
+## Conferences
 
-- **2026** – Dutch Development Economics PhD Workshop, Amsterdam
-- **2026** – ISEO Institute, Iseo, Italy
-- **2026** – KVS New Paper Series, The Hague
-- **2026** – Leuven Economics of Education Research, Leuven
-- **2026** – Lisbon Economics and Statistics of Education, Lisbon
-- **2025** – Reaching New Heights in Early Childhood Research, Utrecht
-- **2024, 2025** – Eastern Economic Association, Boston
-- **2023** – Promoting Inclusion in Economic Research, Williams College
+<div class="cv-section">
+  <div class="cv-entry">
+    <div class="cv-year">2026</div>
+    <div class="cv-body">Dutch Development Economics PhD Workshop, Amsterdam</div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2026</div>
+    <div class="cv-body">ISEO Institute, Iseo, Italy</div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2026</div>
+    <div class="cv-body">KVS New Paper Series, The Hague</div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2026</div>
+    <div class="cv-body">Leuven Economics of Education Research, Leuven</div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2026</div>
+    <div class="cv-body">Lisbon Economics and Statistics of Education, Lisbon</div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2025</div>
+    <div class="cv-body">Reaching New Heights in Early Childhood Research, Utrecht</div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2024–2025</div>
+    <div class="cv-body">Eastern Economic Association, Boston</div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2023</div>
+    <div class="cv-body">Promoting Inclusion in Economic Research, Williams College</div>
+  </div>
+</div>
 
 ---
 
-## Funding & Grants
+## Funding and Grants
 
-- **2026** – Dynamic of Youth Early Childhood Funding, Utrecht University
-- **2026** – Utrecht University School of Economics Research Institute
+<div class="cv-section">
+  <div class="cv-entry">
+    <div class="cv-year">2026</div>
+    <div class="cv-body">
+      <strong>Dynamics of Youth Early Childhood Funding</strong>
+      <span class="cv-where">, Utrecht University</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2026</div>
+    <div class="cv-body">
+      <strong>Utrecht University School of Economics Research Institute</strong>
+    </div>
+  </div>
+</div>
 
 ---
 
 ## Community Engagement
 
-### Migration and Refugees
-- **2023** – Participant, *United States Dept. of Education: Refugees & Migration Seminar*, Amman, Jordan
-- **2022** – Intern, *Icelandic Human Rights Centre*, Reykjavik
-- **2022** – Volunteer, *Danish Refugee Council*, Copenhagen
+<p style="color:#555; line-height:1.75; margin-bottom:28px;">Long before I was a researcher, I was a volunteer. Starting in high school and running through my undergraduate years, I kept finding my way into programs and organizations working on the same problems I now study. Some of this was planned; a lot of it was just showing up wherever I could be useful. The list below is roughly chronological — a single thread of involvement across youth development, homelessness, refugee support, and housing equity, with academic leadership woven in alongside.</p>
 
-### Homelessness and Youth Development
-- **2023–2024** – Intern, *Center for Housing Equity and Opportunity*, Eastern Connecticut
-- **2021** – Intern, *Southeastern Connecticut Community Land Trust*, New London
-- **2021** – Intern, *Elks Club Food Pantry*, New London
-- **2020** – Intern, *New London Homeless Hospitality Center*, New London
-- **2017–2019** – Mentor, *Project LIFT*, Saratoga Springs
-
-### Academic & Leadership
-- **2025–2027** – PhD Representative, *Utrecht School of Economics*
-- **2023–2025** – Student Assistant, *Center for Global Challenges*, Utrecht University
-- **2022–2023** – Chair, *Economics Student Advisory Board*, Connecticut College
-- **2021–2023** – Chair, *Human Development Student Advisory Board*, Connecticut College
-- **2022–2023** – Office Assistant, *Human Development Department*, Connecticut College
-- **2021** – Fellow, *PPIA Public Service Weekend*, Carnegie Mellon University
+<div class="cv-section">
+  <div class="cv-entry">
+    <div class="cv-year">2025–2027</div>
+    <div class="cv-body">
+      <strong>PhD Representative</strong>, Utrecht School of Economics
+      <span class="cv-note">Coordinates PhD feedback sessions, onboarding for new students, social events, and liaison to the department research institute and faculty.</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2023–2025</div>
+    <div class="cv-body">
+      <strong>Student Assistant</strong>, Center for Global Challenges, Utrecht University
+      <span class="cv-note">Coordinated student events, established a cross-disciplinary student council, and organized programming focused on the Global South.</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2023–2024</div>
+    <div class="cv-body">
+      <strong>Intern</strong>, Center for Housing Equity and Opportunity
+      <span class="cv-where">, Eastern Connecticut</span>
+      <span class="cv-note">Conducted housing equity research and mapped local zoning decision-makers.</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2023</div>
+    <div class="cv-body">
+      <strong>Participant</strong>, U.S. Department of Education: Refugees and Migration Seminar
+      <span class="cv-where">, Amman, Jordan</span>
+      <span class="cv-note">Competitively selected seminar; visited refugee camps and engaged with NGOs and government officials on the ground.</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2022–2023</div>
+    <div class="cv-body">
+      <strong>Chair</strong>, Student Advisory Board (Economics and Human Development)
+      <span class="cv-where">, Connecticut College</span>
+      <span class="cv-note">Liaison between students and faculty in two departments; organized engagement events.</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2021–2023</div>
+    <div class="cv-body">
+      <strong>Fellow</strong>, Holleran Center for Community Action
+      <span class="cv-where">, Connecticut College</span>
+      <span class="cv-note">Advised 100+ students in community placements; promoted engagement through outreach and classroom presentations.</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2022</div>
+    <div class="cv-body">
+      <strong>Intern</strong>, Icelandic Human Rights Centre
+      <span class="cv-where">, Reykjavik, Iceland</span>
+      <span class="cv-note">Developed resources on immigration and asylum processes for people navigating them for the first time; coordinated legal appointments and communications.</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2022</div>
+    <div class="cv-body">
+      <strong>Volunteer</strong>, Danish Refugee Council
+      <span class="cv-where">, Copenhagen, Denmark</span>
+      <span class="cv-note">Distributed resources to arriving refugees; organized a computer donation drive; developed adult ESL lessons.</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2022–2023</div>
+    <div class="cv-body">
+      <strong>Office Assistant</strong>, Human Development Department
+      <span class="cv-where">, Connecticut College</span>
+      <span class="cv-note">Administrative and research support; managed confidential materials.</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2021</div>
+    <div class="cv-body">
+      <strong>Fellow</strong>, PPIA Public Service Weekend
+      <span class="cv-where">, Carnegie Mellon University</span>
+      <span class="cv-note">Competitively selected public service conference; participated in an equity-focused policy hackathon.</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2021</div>
+    <div class="cv-body">
+      <strong>Intern</strong>, Southeastern Connecticut Community Land Trust
+      <span class="cv-where">, New London, CT</span>
+      <span class="cv-note">Researched zoning and segregation; presented findings to promote equitable homeownership.</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2021</div>
+    <div class="cv-body">
+      <strong>Intern</strong>, Elks Club Food Pantry
+      <span class="cv-where">, New London, CT</span>
+      <span class="cv-note">Supported food distribution for 200+ families; delivered groceries to homebound residents.</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2020</div>
+    <div class="cv-body">
+      <strong>Intern</strong>, New London Homeless Hospitality Center
+      <span class="cv-where">, New London, CT</span>
+      <span class="cv-note">Staffed homeless helpline; managed social media outreach.</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2017–2019</div>
+    <div class="cv-body">
+      <strong>Mentor</strong>, Project LIFT
+      <span class="cv-where">, Saratoga Springs, NY</span>
+      <span class="cv-note">Weekly mentoring program for at-risk elementary students. Joined below the minimum volunteer age; kept coming back every week for two years.</span>
+    </div>
+  </div>
+</div>
 
 <a href="#" class="back-to-top">↑ Back to Top</a>
 
