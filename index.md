@@ -263,11 +263,11 @@ layout: home
 
 <div class="about-container">
   <div class="about-text">
-    My research sits at the intersection of education, development, and policy. I study early childhood programs: who gains access, how program design shapes outcomes, and what expansions mean for the children already inside the system. My current work uses randomized trials and linked administrative data to ask questions that standard evaluations miss — not just whether a program works for those who enter, but what it does to those already enrolled, and whether the tools we use to measure child development are giving us the right answers. I am also interested in how early investments interact with family resources and labor market decisions, and in migration and refugee integration.
+    My research sits at the intersection of education, development, and policy. I study early childhood programs: who gains access, how program design shapes outcomes, and what expansions mean for the children already inside the system. My current work uses randomized trials and linked administrative data to ask questions that standard evaluations miss -- not just whether a program works for those who enter, but what it does to those already enrolled, and whether the tools we use to measure child development are giving us accurate answers. I am also interested in how early investments interact with family resources and labor market decisions, and in migration and refugee integration.
 
     <br><br>
 
-    I came to these questions through years of on-the-ground work before I started studying them. I mentored elementary school students in an after-school program for at-risk youth, taught ESL to adult refugees, worked in a toddler classroom for four years, staffed a homeless helpline, ran food distribution for hundreds of families, and spent time in Copenhagen and Reykjavik working directly with refugee organizations. That work shaped what I study and how I think about it.
+    I came to these questions through years of on-the-ground work before I started studying them. I mentored elementary school students in an after-school program for at-risk youth, taught ESL to adult refugees, worked in a toddler classroom for four years, staffed a homeless helpline, ran food distribution for hundreds of families, and spent time in Reykjavik working directly with refugee organizations. That work shaped what I study and how I think about it.
 
     <br><br>
 
@@ -414,7 +414,7 @@ layout: home
 
 ## Teaching
 
-<p style="color:#555; line-height:1.75; margin-bottom:28px;">I genuinely like being in the classroom. The challenge of making something digestible and engaging is different every time — adult refugees learning English, six-year-olds in math class, and first-year bachelor students all require completely different approaches — and that is what makes it fun. I am drawn to the moments when something clicks for someone, and I like being the person who helped get them there.</p>
+<p style="color:#555; line-height:1.75; margin-bottom:28px;">I genuinely love being in the classroom. The challenge of making something digestible and engaging is different every time. Adult refugees learning English, six-year-olds in math class, and first-year bachelor students all require completely different approaches, and that is what makes teaching fun. I am drawn to the moments when something clicks for someone, and I love to be a person who helped get them there.</p>
 
 <h3 style="color:#555; font-weight:600; margin-top:28px;">University</h3>
 
@@ -646,7 +646,7 @@ layout: home
 
 ## Leadership
 
-<p style="color:#555; line-height:1.75; margin-bottom:28px;">I grew up quite shy, and what I found — almost by accident — is that having a role or a responsibility made it much easier to find my voice. Leadership positions gave me somewhere to put my energy, and I discovered I genuinely enjoy being someone people can rely on and helping things run well. That has been true whether the role was chairing a student board, representing a PhD cohort, or organizing a cross-disciplinary council from scratch.</p>
+<p style="color:#555; line-height:1.75; margin-bottom:28px;">I grew up quite shy, and what I found (by accident) is that having a role or a responsibility made it much easier to find my voice. Leadership positions gave me somewhere to put my energy, and I discovered I genuinely enjoy being someone people can rely on and helping things run well.</p>
 
 <div class="cv-section">
   <div class="cv-entry">
