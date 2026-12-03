@@ -254,8 +254,6 @@ layout: home
   <a href="#experience">Teaching & Engagement</a>
 </div>
 
-<h1 style="text-align:center; font-size:2rem; font-weight:700; margin-top:32px; margin-bottom:4px; border:none; padding:0;">Annika Brown Steinharter</h1>
-
 <p class="contact-line">
   <a href="mailto:a.f.brown@uu.nl">a.f.brown@uu.nl</a> &nbsp;·&nbsp;
   <a href="assets/Annika_Brown_CV.pdf">Curriculum Vitae</a>
