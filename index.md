@@ -540,7 +540,7 @@ layout: home
     <div class="cv-body">Reaching New Heights in Early Childhood Research, Utrecht</div>
   </div>
   <div class="cv-entry">
-    <div class="cv-year">2024–2025</div>
+    <div class="cv-year">2024, 2025</div>
     <div class="cv-body">Eastern Economic Association, Boston</div>
   </div>
   <div class="cv-entry">
