@@ -1,4 +1,265 @@
-<style> /* ── Reset & Base ── */ body { margin: 0 auto; max-width: 900px; padding: 0 40px; background-color: #fdfdfd; line-height: 1.6; color: #333; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; } /* ── Navigation ── */ .nav-bar { position: sticky; top: 0; width: 100vw; margin-left: calc(-50vw + 50%); background-color: rgba(255, 255, 255, 0.98); display: flex; justify-content: center; gap: 50px; padding: 20px 0; border-bottom: 1px solid #eee; box-shadow: 0 2px 10px rgba(0,0,0,0.05); z-index: 1000; } .nav-bar a { text-decoration: none; color: #444; font-weight: 600; font-size: 1.05rem; transition: color 0.2s ease; } .nav-bar a:hover { color: #007bff; border-bottom: 2px solid #007bff; padding-bottom: 4px; } /* ── Section Headings ── */ h1[id] { scroll-margin-top: 80px; margin-top: 60px; border-bottom: 2px solid #f0f0f0; padding-bottom: 10px; } h2 { margin-top: 40px; color: #444; } hr { margin: 40px 0; border: 0; border-top: 1px solid #eee; } /* ── Contact line ── */ .contact-line { margin-top: 28px; margin-bottom: 8px; font-size: 1rem; color: #555; text-align: center; letter-spacing: 0.03em; } .contact-line a { color: #555; text-decoration: none; border-bottom: 1px solid #ddd; } .contact-line a:hover { color: #007bff; border-color: #007bff; } /* ── About Section ── */ .about-container { display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start; } .about-text { flex: 2; min-width: 300px; line-height: 1.75; font-size: 1.05rem; } .about-image { flex: 1; min-width: 220px; display: flex; flex-direction: column; gap: 20px; } .about-image img { width: 100%; height: auto; border-radius: 16px; box-shadow: 0 8px 20px rgba(0,0,0,0.1); display: block; } /* ── Tags ── */ .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; } .tag { font-size: 0.82rem; font-weight: 500; color: #555; background: #f0f4f8; padding: 4px 10px; border-radius: 20px; } /* ── Research Papers ── */ .paper { margin-bottom: 2rem; } .paper-title { font-weight: 600; font-size: 1.05rem; color: #222; } .paper-authors { color: #666; font-size: 0.95rem; margin: 2px 0 6px; } .paper-status { display: inline-block; font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; padding: 2px 8px; border-radius: 4px; margin-bottom: 8px; } .status-draft { background: #e8f4fd; color: #1a6fa8; } .status-proposal { background: #edf7ed; color: #2e7d32; } .status-progress { background: #fdf3e3; color: #b45309; } .paper-abstract { font-size: 0.95rem; color: #444; line-height: 1.7; margin-top: 6px; } details > summary { cursor: pointer; color: #007bff; font-size: 0.9rem; font-weight: 500; margin-top: 6px; list-style: none; user-select: none; } details > summary::-webkit-details-marker { display: none; } details > summary::before { content: "▸ "; } details[open] > summary::before { content: "▾ "; } /* ── CV Table Sections ── */ .cv-section { margin-bottom: 2.5rem; } .cv-entry { display: grid; grid-template-columns: 90px 1fr; gap: 0 20px; margin-bottom: 1rem; font-size: 0.97rem; line-height: 1.5; } .cv-year { color: #999; font-size: 0.88rem; padding-top: 2px; white-space: nowrap; } .cv-body strong { color: #222; font-weight: 600; } .cv-body .cv-where { color: #666; font-style: italic; } .cv-body .cv-note { display: block; margin-top: 4px; font-size: 0.9rem; color: #666; line-height: 1.5; } /* ── Back to Top ── */ .back-to-top { display: inline-block; margin-top: 20px; font-size: 0.88rem; color: #aaa; text-decoration: none; } .back-to-top:hover { color: #007bff; } /* ── Footer ── */ .site-footer { margin-top: 60px; padding: 30px 0 40px; border-top: 1px solid #eee; text-align: center; font-size: 0.88rem; color: #aaa; } .site-footer a { color: #666; text-decoration: none; } .site-footer a:hover { color: #007bff; } </style> <div class="nav-bar"> <a href="#about">About</a> <a href="#research">Research</a> <a href="#cv">Education</a> <a href="#experience">Teaching & Engagement</a> </div> <p class="contact-line"> <a href="mailto:a.f.brown@uu.nl">a.f.brown@uu.nl</a> &nbsp;·&nbsp; <a href="assets/Annika_Brown_CV.pdf">Curriculum Vitae</a> </p>
+---
+layout: home
+---
+
+<style>
+  /* ── Reset & Base ── */
+  body {
+    margin: 0 auto;
+    max-width: 900px;
+    padding: 0 40px;
+    background-color: #fdfdfd;
+    line-height: 1.6;
+    color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+
+  /* ── Navigation ── */
+  .nav-bar {
+    position: sticky;
+    top: 0;
+    width: 100vw;
+    margin-left: calc(-50vw + 50%);
+    background-color: rgba(255, 255, 255, 0.98);
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    z-index: 1000;
+  }
+
+  .nav-bar a {
+    text-decoration: none;
+    color: #444;
+    font-weight: 600;
+    font-size: 1.05rem;
+    transition: color 0.2s ease;
+  }
+
+  .nav-bar a:hover {
+    color: #007bff;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 4px;
+  }
+
+  /* ── Section Headings ── */
+  h1[id] {
+    scroll-margin-top: 80px;
+    margin-top: 60px;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 10px;
+  }
+
+  h2 { margin-top: 40px; color: #444; }
+
+  hr {
+    margin: 40px 0;
+    border: 0;
+    border-top: 1px solid #eee;
+  }
+
+  /* ── Contact line ── */
+  .contact-line {
+    margin-top: 28px;
+    margin-bottom: 8px;
+    font-size: 1rem;
+    color: #555;
+    text-align: center;
+    letter-spacing: 0.03em;
+  }
+
+  .contact-line a {
+    color: #555;
+    text-decoration: none;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .contact-line a:hover { color: #007bff; border-color: #007bff; }
+
+  /* ── About Section ── */
+  .about-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: flex-start;
+  }
+
+  .about-text {
+    flex: 2;
+    min-width: 300px;
+    line-height: 1.75;
+    font-size: 1.05rem;
+  }
+
+  .about-image {
+    flex: 1;
+    min-width: 220px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .about-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    display: block;
+  }
+
+  /* ── Tags ── */
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+  }
+
+  .tag {
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: #555;
+    background: #f0f4f8;
+    padding: 4px 10px;
+    border-radius: 20px;
+  }
+
+  /* ── Research Papers ── */
+  .paper {
+    margin-bottom: 2rem;
+  }
+
+  .paper-title {
+    font-weight: 600;
+    font-size: 1.05rem;
+    color: #222;
+  }
+
+  .paper-authors {
+    color: #666;
+    font-size: 0.95rem;
+    margin: 2px 0 6px;
+  }
+
+  .paper-status {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+  }
+
+  .status-draft      { background: #e8f4fd; color: #1a6fa8; }
+  .status-proposal   { background: #edf7ed; color: #2e7d32; }
+  .status-progress   { background: #fdf3e3; color: #b45309; }
+
+  .paper-abstract {
+    font-size: 0.95rem;
+    color: #444;
+    line-height: 1.7;
+    margin-top: 6px;
+  }
+
+  details > summary {
+    cursor: pointer;
+    color: #007bff;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-top: 6px;
+    list-style: none;
+    user-select: none;
+  }
+
+  details > summary::-webkit-details-marker { display: none; }
+  details > summary::before { content: "▸ "; }
+  details[open] > summary::before { content: "▾ "; }
+
+  /* ── CV Table Sections ── */
+  .cv-section {
+    margin-bottom: 2.5rem;
+  }
+
+  .cv-entry {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    gap: 0 20px;
+    margin-bottom: 1rem;
+    font-size: 0.97rem;
+    line-height: 1.5;
+  }
+
+  .cv-year {
+    color: #999;
+    font-size: 0.88rem;
+    padding-top: 2px;
+    white-space: nowrap;
+  }
+
+  .cv-body strong {
+    color: #222;
+    font-weight: 600;
+  }
+
+  .cv-body .cv-where {
+    color: #666;
+    font-style: italic;
+  }
+
+  .cv-body .cv-note {
+    display: block;
+    margin-top: 4px;
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.5;
+  }
+
+  /* ── Back to Top ── */
+  .back-to-top {
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 0.88rem;
+    color: #aaa;
+    text-decoration: none;
+  }
+
+  .back-to-top:hover { color: #007bff; }
+
+  /* ── Footer ── */
+  .site-footer {
+    margin-top: 60px;
+    padding: 30px 0 40px;
+    border-top: 1px solid #eee;
+    text-align: center;
+    font-size: 0.88rem;
+    color: #aaa;
+  }
+
+  .site-footer a {
+    color: #666;
+    text-decoration: none;
+  }
+
+  .site-footer a:hover { color: #007bff; }
+</style>
+
+<div class="nav-bar">
+  <a href="#about">About</a>
+  <a href="#research">Research</a>
+  <a href="#cv">Education</a>
+  <a href="#experience">Teaching & Engagement</a>
+</div>
+
+<h1 style="text-align:center; font-size:2rem; font-weight:700; margin-top:32px; margin-bottom:4px; border:none; padding:0;">Annika Brown Steinharter</h1>
+
+<p class="contact-line">
+  <a href="mailto:a.f.brown@uu.nl">a.f.brown@uu.nl</a> &nbsp;·&nbsp;
+  <a href="assets/Annika_Brown_CV.pdf">Curriculum Vitae</a>
+</p>
 
 ---
 
@@ -7,15 +268,15 @@
 
 <div class="about-container">
   <div class="about-text">
-    My research sits at the intersection of education, development, and policy. I study early childhood programs: who gains access, how program design shapes outcomes, and what expansions mean for the children already inside the system. My current work uses randomized trials and linked administrative data to ask questions that standard evaluations miss -- not just whether a program works for those who enter, but what it does to those already enrolled, and whether the tools we use to measure child development are giving us accurate answers. I am also interested in how early investments interact with family resources and labor market decisions, and in migration and refugee integration.
+    My research sits at the intersection of education, development, and policy. I study early childhood programs: who gains access, how program design shapes outcomes, and what expansions mean for the children already inside the system. My current work uses randomized trials and linked administrative data to ask questions that standard evaluations miss — not just whether a program works for those who enter, but what it does to those already enrolled, and whether the tools we use to measure child development are giving us the right answers. I am also interested in how early investments interact with family resources and labor market decisions, and in migration and refugee integration.
 
     <br><br>
 
-    I came to these questions through years of on-the-ground work before I started studying them. I mentored elementary school students in an after-school program for at-risk youth, taught ESL to adult refugees, worked in a toddler classroom for four years, staffed a homeless helpline, ran food distribution for hundreds of families, and spent time in Reykjavik working directly with refugee organizations. That work shaped what I study and how I think about it.
+    I came to these questions through years of on-the-ground work before I started studying them. I mentored elementary school students in an after-school program for at-risk youth, taught ESL to adult refugees, worked in a toddler classroom for four years, staffed a homeless helpline, ran food distribution for hundreds of families, and spent time in Copenhagen and Reykjavik working directly with refugee organizations. That work shaped what I study and how I think about it.
 
     <br><br>
 
-    Outside of research, you will find me outside!
+    Outside of research, you will find me outside.
 
     <div class="tags">
       <span class="tag">Applied Microeconomics</span>
@@ -158,7 +419,7 @@
 
 ## Teaching
 
-<p style="color:#555; line-height:1.75; margin-bottom:28px;">I genuinely love being in the classroom. The challenge of making something digestible and engaging is different every time. Adult refugees learning English, six-year-olds in math class, and first-year bachelor students all require completely different approaches, and that is what makes teaching fun. I am drawn to the moments when something clicks for someone, and I love to be a person who helped get them there.</p>
+<p style="color:#555; line-height:1.75; margin-bottom:28px;">I genuinely like being in the classroom. The challenge of making something digestible and engaging is different every time — adult refugees learning English, six-year-olds in math class, and first-year bachelor students all require completely different approaches — and that is what makes it fun. I am drawn to the moments when something clicks for someone, and I like being the person who helped get them there.</p>
 
 <h3 style="color:#555; font-weight:600; margin-top:28px;">University</h3>
 
@@ -284,7 +545,7 @@
     <div class="cv-body">Reaching New Heights in Early Childhood Research, Utrecht</div>
   </div>
   <div class="cv-entry">
-    <div class="cv-year">2024, 2025</div>
+    <div class="cv-year">2024–2025</div>
     <div class="cv-body">Eastern Economic Association, Boston</div>
   </div>
   <div class="cv-entry">
@@ -320,6 +581,14 @@
 <p style="color:#555; line-height:1.75; margin-bottom:28px;">Long before I was a researcher, I was a volunteer. Starting in high school and running through my undergraduate years, I kept finding my way into programs and organizations working on the same problems I now study. Some of it was planned; a lot of it was just showing up wherever I could be useful.</p>
 
 <div class="cv-section">
+  <div class="cv-entry">
+    <div class="cv-year">2023–2024</div>
+    <div class="cv-body">
+      <strong>Volunteer Coordinator</strong>, Stichting Dar al Yasmin
+      <span class="cv-where">, Nijmegen, Netherlands</span>
+      <span class="cv-note">Coordinated events and workshops for 70+ volunteers working to support newcomers and asylum seekers in the Netherlands.</span>
+    </div>
+  </div>
   <div class="cv-entry">
     <div class="cv-year">2023–2024</div>
     <div class="cv-body">
@@ -390,7 +659,7 @@
 
 ## Leadership
 
-<p style="color:#555; line-height:1.75; margin-bottom:28px;">I grew up quite shy, and what I found (by accident) is that having a role or a responsibility made it much easier to find my voice. Leadership positions gave me somewhere to put my energy, and I discovered I genuinely enjoy being someone people can rely on and helping things run well.</p>
+<p style="color:#555; line-height:1.75; margin-bottom:28px;">I grew up quite shy, and what I found — almost by accident — is that having a role or a responsibility made it much easier to find my voice. Leadership positions gave me somewhere to put my energy, and I discovered I genuinely enjoy being someone people can rely on and helping things run well. That has been true whether the role was chairing a student board, representing a PhD cohort, or organizing a cross-disciplinary council from scratch.</p>
 
 <div class="cv-section">
   <div class="cv-entry">
