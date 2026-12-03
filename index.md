@@ -271,7 +271,7 @@ layout: home
 
     <br><br>
 
-    Outside of research, you will find me outside.
+    Outside of research, you will find me outside!
 
     <div class="tags">
       <span class="tag">Applied Microeconomics</span>
