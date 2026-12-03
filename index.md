@@ -248,7 +248,7 @@ layout: home
   <a href="#about">About</a>
   <a href="#research">Research</a>
   <a href="#cv">Education</a>
-  <a href="#experience">Teaching & Experience</a>
+  <a href="#experience">Teaching & Engagement</a>
 </div>
 
 <p class="contact-line">
@@ -414,7 +414,7 @@ layout: home
 
 ## Teaching
 
-<p style="color:#555; line-height:1.75; margin-bottom:28px;">Teaching has been a constant across my life, and the through-line is always the same: I care about connecting with people one on one and finding ways to get them genuinely interested. The challenge of that is different at every age and in every context, and I find it enjoyable at all of them.</p>
+<p style="color:#555; line-height:1.75; margin-bottom:28px;">I genuinely like being in the classroom. The challenge of making something digestible and engaging is different every time — adult refugees learning English, six-year-olds in math class, and first-year bachelor students all require completely different approaches — and that is what makes it fun. I am drawn to the moments when something clicks for someone, and I like being the person who helped get them there.</p>
 
 <h3 style="color:#555; font-weight:600; margin-top:28px;">University</h3>
 
@@ -571,25 +571,11 @@ layout: home
 
 ---
 
-## Community Engagement
+## Volunteering
 
-<p style="color:#555; line-height:1.75; margin-bottom:28px;">Long before I was a researcher, I was a volunteer. Starting in high school and running through my undergraduate years, I kept finding my way into programs and organizations working on the same problems I now study. Some of this was planned; a lot of it was just showing up wherever I could be useful. The list below is roughly chronological — a single thread of involvement across youth development, homelessness, refugee support, and housing equity, with academic leadership woven in alongside.</p>
+<p style="color:#555; line-height:1.75; margin-bottom:28px;">Long before I was a researcher, I was a volunteer. Starting in high school and running through my undergraduate years, I kept finding my way into programs and organizations working on the same problems I now study. Some of it was planned; a lot of it was just showing up wherever I could be useful.</p>
 
 <div class="cv-section">
-  <div class="cv-entry">
-    <div class="cv-year">2025–2027</div>
-    <div class="cv-body">
-      <strong>PhD Representative</strong>, Utrecht School of Economics
-      <span class="cv-note">Coordinates PhD feedback sessions, onboarding for new students, social events, and liaison to the department research institute and faculty.</span>
-    </div>
-  </div>
-  <div class="cv-entry">
-    <div class="cv-year">2023–2025</div>
-    <div class="cv-body">
-      <strong>Student Assistant</strong>, Center for Global Challenges, Utrecht University
-      <span class="cv-note">Coordinated student events, established a cross-disciplinary student council, and organized programming focused on the Global South.</span>
-    </div>
-  </div>
   <div class="cv-entry">
     <div class="cv-year">2023–2024</div>
     <div class="cv-body">
@@ -607,22 +593,6 @@ layout: home
     </div>
   </div>
   <div class="cv-entry">
-    <div class="cv-year">2022–2023</div>
-    <div class="cv-body">
-      <strong>Chair</strong>, Student Advisory Board (Economics and Human Development)
-      <span class="cv-where">, Connecticut College</span>
-      <span class="cv-note">Liaison between students and faculty in two departments; organized engagement events.</span>
-    </div>
-  </div>
-  <div class="cv-entry">
-    <div class="cv-year">2021–2023</div>
-    <div class="cv-body">
-      <strong>Fellow</strong>, Holleran Center for Community Action
-      <span class="cv-where">, Connecticut College</span>
-      <span class="cv-note">Advised 100+ students in community placements; promoted engagement through outreach and classroom presentations.</span>
-    </div>
-  </div>
-  <div class="cv-entry">
     <div class="cv-year">2022</div>
     <div class="cv-body">
       <strong>Intern</strong>, Icelandic Human Rights Centre
@@ -636,22 +606,6 @@ layout: home
       <strong>Volunteer</strong>, Danish Refugee Council
       <span class="cv-where">, Copenhagen, Denmark</span>
       <span class="cv-note">Distributed resources to arriving refugees; organized a computer donation drive; developed adult ESL lessons.</span>
-    </div>
-  </div>
-  <div class="cv-entry">
-    <div class="cv-year">2022–2023</div>
-    <div class="cv-body">
-      <strong>Office Assistant</strong>, Human Development Department
-      <span class="cv-where">, Connecticut College</span>
-      <span class="cv-note">Administrative and research support; managed confidential materials.</span>
-    </div>
-  </div>
-  <div class="cv-entry">
-    <div class="cv-year">2021</div>
-    <div class="cv-body">
-      <strong>Fellow</strong>, PPIA Public Service Weekend
-      <span class="cv-where">, Carnegie Mellon University</span>
-      <span class="cv-note">Competitively selected public service conference; participated in an equity-focused policy hackathon.</span>
     </div>
   </div>
   <div class="cv-entry">
@@ -684,6 +638,61 @@ layout: home
       <strong>Mentor</strong>, Project LIFT
       <span class="cv-where">, Saratoga Springs, NY</span>
       <span class="cv-note">Weekly mentoring program for at-risk elementary students. Joined below the minimum volunteer age; kept coming back every week for two years.</span>
+    </div>
+  </div>
+</div>
+
+---
+
+## Leadership
+
+<p style="color:#555; line-height:1.75; margin-bottom:28px;">I grew up quite shy, and what I found — almost by accident — is that having a role or a responsibility made it much easier to find my voice. Leadership positions gave me somewhere to put my energy, and I discovered I genuinely enjoy being someone people can rely on and helping things run well. That has been true whether the role was chairing a student board, representing a PhD cohort, or organizing a cross-disciplinary council from scratch.</p>
+
+<div class="cv-section">
+  <div class="cv-entry">
+    <div class="cv-year">2025–2027</div>
+    <div class="cv-body">
+      <strong>PhD Representative</strong>, Utrecht School of Economics
+      <span class="cv-note">Coordinates PhD feedback sessions, onboarding for new students, social events, and liaison to the department research institute and faculty.</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2023–2025</div>
+    <div class="cv-body">
+      <strong>Student Assistant</strong>, Center for Global Challenges, Utrecht University
+      <span class="cv-note">Coordinated student events, established a cross-disciplinary student council, and organized programming focused on the Global South.</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2022–2023</div>
+    <div class="cv-body">
+      <strong>Chair</strong>, Student Advisory Board (Economics and Human Development)
+      <span class="cv-where">, Connecticut College</span>
+      <span class="cv-note">Liaison between students and faculty in two departments; organized engagement events.</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2021–2023</div>
+    <div class="cv-body">
+      <strong>Fellow</strong>, Holleran Center for Community Action
+      <span class="cv-where">, Connecticut College</span>
+      <span class="cv-note">Advised 100+ students in community placements; promoted engagement through outreach and classroom presentations.</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2022–2023</div>
+    <div class="cv-body">
+      <strong>Office Assistant</strong>, Human Development Department
+      <span class="cv-where">, Connecticut College</span>
+      <span class="cv-note">Administrative and research support; managed confidential materials.</span>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-year">2021</div>
+    <div class="cv-body">
+      <strong>Fellow</strong>, PPIA Public Service Weekend
+      <span class="cv-where">, Carnegie Mellon University</span>
+      <span class="cv-note">Competitively selected public service conference; participated in an equity-focused policy hackathon.</span>
     </div>
   </div>
 </div>
