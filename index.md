@@ -206,9 +206,10 @@ layout: home
   <a href="#experience">Teaching & Experience</a>
 </div>
 
-Hi! I'm **Annika Brown**, a second-year Economics Ph.D. student at Utrecht University. My research focuses on early childhood education — access, program design, and impacts — with an emphasis on what works, for whom, and why. I also work on migration and refugee integration. You can reach me at [a.f.brown@uu.nl](mailto:a.f.brown@uu.nl) or download my CV [here](assets/Annika_Brown_CV.pdf).
-
----
+<p style="margin-top: 24px; font-size: 1rem; color: #555;">
+  <a href="mailto:a.f.brown@uu.nl">a.f.brown@uu.nl</a> &nbsp;·&nbsp;
+  <a href="assets/Annika_Brown_CV.pdf">Curriculum Vitae</a>
+</p>
 
 <a name="about"></a>
 <h1 id="about">About Me</h1>
@@ -219,7 +220,7 @@ Hi! I'm **Annika Brown**, a second-year Economics Ph.D. student at Utrecht Unive
     <br><br>
     I came to these questions through years of on-the-ground work with children, families, and marginalized communities — including refugees and people experiencing homelessness — beginning at age 15. I combine that practical experience with research, seeking solutions developed in collaboration with those affected.
     <br><br>
-    Outside of research, you'll find me camping, hiking, kayaking, or on a horse.
+    Outside of research, you'll find me outside.
   </div>
   <div class="about-image">
     <img src="{{ '/assets/pic.jpg' | relative_url }}" alt="Annika Brown">
@@ -343,15 +344,6 @@ Hi! I'm **Annika Brown**, a second-year Economics Ph.D. student at Utrecht Unive
       <li>Linked Administrative Data</li>
       <li>Item-Level Assessment Data</li>
       <li>Survey & Field Data</li>
-    </ul>
-  </div>
-  <div class="skill-block">
-    <h3>Software</h3>
-    <ul>
-      <li>Stata (Advanced)</li>
-      <li>R (Advanced)</li>
-      <li>LaTeX (Advanced)</li>
-      <li>Python (Basic)</li>
     </ul>
   </div>
 </div>
